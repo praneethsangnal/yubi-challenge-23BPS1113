@@ -1,0 +1,66 @@
+{
+  "valuation_date": "2026-12-04",
+  "par_frequency": 2,
+  "quotes": [
+    {
+      "tenor": "1M",
+      "type": "deposit",
+      "rate": 0.0541
+    },
+    {
+      "tenor": "3M",
+      "type": "deposit",
+      "rate": 0.0553
+    },
+    {
+      "tenor": "6M",
+      "type": "deposit",
+      "rate": 0.0567
+    },
+    {
+      "tenor": "1Y",
+      "type": "par",
+      "rate": 0.0579
+    },
+    {
+      "tenor": "2Y",
+      "type": "par",
+      "rate": 0.0594
+    },
+    {
+      "tenor": "3Y",
+      "type": "par",
+      "rate": 0.0611
+    },
+    {
+      "tenor": "5Y",
+      "type": "par",
+      "rate": 0.0634
+    },
+    {
+      "tenor": "7Y",
+      "type": "par",
+      "rate": 0.0652
+    },
+    {
+      "tenor": "10Y",
+      "type": "par",
+      "rate": 0.0668
+    },
+    {
+      "tenor": "15Y",
+      "type": "par",
+      "rate": 0.0689
+    },
+    {
+      "tenor": "20Y",
+      "type": "par",
+      "rate": 0.0701
+    },
+    {
+      "tenor": "30Y",
+      "type": "par",
+      "rate": 0.0712
+    }
+  ]
+}

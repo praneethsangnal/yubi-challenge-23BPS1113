@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bondpx"
+version = "1.0.0"
+description = "Deterministic bond pricing engine"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.3.3"]
+
+[project.optional-dependencies]
+test = ["pytest==8.4.2", "hypothesis==6.140.2"]
+
+[project.scripts]
+bondpx = "bondpx.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+bondpx = ["web/*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"

@@ -1,0 +1,285 @@
+{
+ "calendars": {
+  "IN-SAMPLE": {
+   "weekend": [
+    "SAT",
+    "SUN"
+   ],
+   "holidays": [
+    "2026-12-25",
+    "2027-01-26",
+    "2027-03-22",
+    "2027-03-26",
+    "2027-04-14",
+    "2027-04-15",
+    "2027-08-16",
+    "2027-10-29",
+    "2027-11-19",
+    "2028-01-26",
+    "2028-08-15",
+    "2028-10-02",
+    "2028-12-25"
+   ]
+  }
+ },
+ "bonds": [
+  {
+   "id": "NCD-A",
+   "description": "Fictional 5Y senior secured NCD",
+   "issue_date": "2025-06-16",
+   "maturity_date": "2030-06-16",
+   "frequency": 2,
+   "day_count": "ACT/365F",
+   "coupon": {
+    "type": "fixed",
+    "rate": 0.0925
+   },
+   "calendar": "IN-SAMPLE",
+   "business_day_convention": "FOLLOWING",
+   "settlement_lag": 1,
+   "record_days": 15
+  },
+  {
+   "id": "GSEC-B",
+   "description": "Fictional 10Y sovereign, 30/360",
+   "issue_date": "2024-02-08",
+   "maturity_date": "2034-02-08",
+   "frequency": 2,
+   "day_count": "30/360",
+   "coupon": {
+    "type": "fixed",
+    "rate": 0.0718
+   },
+   "calendar": "IN-SAMPLE",
+   "business_day_convention": "UNADJUSTED",
+   "settlement_lag": 1
+  },
+  {
+   "id": "AMRT-C",
+   "description": "Fictional amortising NCD, quarterly",
+   "issue_date": "2025-09-30",
+   "maturity_date": "2029-09-30",
+   "frequency": 4,
+   "day_count": "ACT/ACT-ISDA",
+   "coupon": {
+    "type": "fixed",
+    "rate": 0.104
+   },
+   "calendar": "IN-SAMPLE",
+   "business_day_convention": "FOLLOWING",
+   "settlement_lag": 1,
+   "end_of_month": true,
+   "amortization": [
+    {
+     "date": "2027-09-30",
+     "percent": 25
+    },
+    {
+     "date": "2028-09-30",
+     "percent": 25
+    }
+   ]
+  },
+  {
+   "id": "CALL-D",
+   "description": "Fictional callable step-up",
+   "issue_date": "2024-03-15",
+   "maturity_date": "2036-03-15",
+   "frequency": 1,
+   "day_count": "ACT/ACT-ICMA",
+   "coupon": {
+    "type": "fixed",
+    "rate": 0.0975,
+    "steps": [
+     {
+      "from": "2029-03-15",
+      "rate": 0.105
+     }
+    ]
+   },
+   "calendar": "IN-SAMPLE",
+   "business_day_convention": "FOLLOWING",
+   "settlement_lag": 1,
+   "calls": [
+    {
+     "date": "2029-03-15",
+     "price": 101
+    },
+    {
+     "date": "2031-03-15",
+     "price": 100
+    }
+   ]
+  },
+  {
+   "id": "PUT-E",
+   "description": "Fictional puttable NCD, monthly pay",
+   "issue_date": "2026-01-20",
+   "maturity_date": "2031-01-20",
+   "frequency": 12,
+   "day_count": "ACT/365F",
+   "coupon": {
+    "type": "fixed",
+    "rate": 0.099
+   },
+   "calendar": "IN-SAMPLE",
+   "business_day_convention": "FOLLOWING",
+   "settlement_lag": 1,
+   "puts": [
+    {
+     "date": "2029-01-20",
+     "price": 100
+    }
+   ]
+  },
+  {
+   "id": "ZERO-F",
+   "description": "Fictional deep discount bond",
+   "issue_date": "2025-01-10",
+   "maturity_date": "2032-01-10",
+   "frequency": 1,
+   "day_count": "ACT/365F",
+   "coupon": {
+    "type": "zero"
+   },
+   "calendar": "IN-SAMPLE",
+   "business_day_convention": "FOLLOWING",
+   "settlement_lag": 1
+  },
+  {
+   "id": "FRN-G",
+   "description": "Fictional floating rate note, capped",
+   "issue_date": "2026-09-15",
+   "maturity_date": "2031-09-15",
+   "frequency": 4,
+   "day_count": "ACT/360",
+   "coupon": {
+    "type": "floating",
+    "spread": 0.0185,
+    "floor": 0.065,
+    "cap": 0.095,
+    "fixings": [
+     {
+      "period_start": "2026-09-15",
+      "rate": 0.0558
+     }
+    ]
+   },
+   "calendar": "IN-SAMPLE",
+   "business_day_convention": "FOLLOWING",
+   "settlement_lag": 1
+  },
+  {
+   "id": "STUB-H",
+   "description": "Fictional long first coupon",
+   "issue_date": "2026-08-03",
+   "maturity_date": "2033-04-30",
+   "frequency": 2,
+   "day_count": "30E/360",
+   "coupon": {
+    "type": "fixed",
+    "rate": 0.0865
+   },
+   "calendar": "IN-SAMPLE",
+   "business_day_convention": "FOLLOWING",
+   "settlement_lag": 1,
+   "first_coupon_date": "2027-04-30",
+   "end_of_month": true
+  },
+  {
+   "id": "XIRR-I",
+   "description": "Fictional NCD quoted on XIRR basis",
+   "issue_date": "2025-11-27",
+   "maturity_date": "2028-11-27",
+   "frequency": 4,
+   "day_count": "ACT/365F",
+   "coupon": {
+    "type": "fixed",
+    "rate": 0.1115
+   },
+   "calendar": "IN-SAMPLE",
+   "business_day_convention": "FOLLOWING",
+   "settlement_lag": 1,
+   "yield_convention": "xirr",
+   "record_days": 7
+  },
+  {
+   "id": "USD-J",
+   "description": "Fictional corporate on US 30U/360 terms",
+   "issue_date": "2023-02-28",
+   "maturity_date": "2033-02-28",
+   "frequency": 2,
+   "day_count": "30U/360",
+   "coupon": {
+    "type": "fixed",
+    "rate": 0.0785
+   },
+   "calendar": "IN-SAMPLE",
+   "business_day_convention": "UNADJUSTED",
+   "settlement_lag": 2,
+   "end_of_month": true
+  }
+ ],
+ "positions": [
+  {
+   "bond_id": "NCD-A",
+   "quote_type": "clean_price",
+   "quote": 103.25,
+   "face_held": 2500000
+  },
+  {
+   "bond_id": "GSEC-B",
+   "quote_type": "yield",
+   "quote": 0.0687,
+   "face_held": 5000000
+  },
+  {
+   "bond_id": "AMRT-C",
+   "quote_type": "clean_price",
+   "quote": 104.1,
+   "face_held": 7500000
+  },
+  {
+   "bond_id": "CALL-D",
+   "quote_type": "clean_price",
+   "quote": 106.4,
+   "face_held": 10000000
+  },
+  {
+   "bond_id": "PUT-E",
+   "quote_type": "z_spread",
+   "quote": 0.021,
+   "face_held": 12500000
+  },
+  {
+   "bond_id": "ZERO-F",
+   "quote_type": "yield",
+   "quote": 0.0815,
+   "face_held": 15000000
+  },
+  {
+   "bond_id": "FRN-G",
+   "quote_type": "z_spread",
+   "quote": 0.0192,
+   "face_held": 17500000
+  },
+  {
+   "bond_id": "STUB-H",
+   "quote_type": "clean_price",
+   "quote": 99.85,
+   "face_held": 20000000
+  },
+  {
+   "bond_id": "XIRR-I",
+   "quote_type": "yield",
+   "quote": 0.1085,
+   "face_held": 22500000
+  },
+  {
+   "bond_id": "USD-J",
+   "quote_type": "dirty_price",
+   "quote": 99.1,
+   "face_held": 25000000
+  }
+ ]
+}

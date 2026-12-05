@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>bondpx console</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <h1>bondpx <span>pricing console</span></h1>
+  <nav><button data-tab="price" class="on">Price a bond</button><button data-tab="demand">Demand elasticity</button></nav>
+</header>
+
+<main id="price" class="tab">
+  <section class="panel">
+    <label>Sample bond<select id="pick"></select></label>
+    <div class="row">
+      <label>Trade date<input id="trade" type="date"></label>
+      <label>Quote type<select id="qtype"><option>clean_price</option><option>dirty_price</option><option>yield</option><option>z_spread</option></select></label>
+      <label>Quote (rates are decimals)<input id="quote" type="number" step="any"></label>
+    </div>
+    <label>Term sheet (editable JSON)<textarea id="sheet" rows="18" spellcheck="false"></textarea></label>
+    <details><summary>Market curve and calendars</summary><textarea id="market" rows="14" spellcheck="false"></textarea></details>
+    <button id="run" class="primary">Price</button>
+    <p id="err" class="error" role="alert"></p>
+  </section>
+  <section class="output">
+    <div id="cards" class="cards"></div>
+    <div class="grid">
+      <figure><figcaption>Clean price against yield</figcaption><svg id="py" viewBox="0 0 420 200"></svg></figure>
+      <figure><figcaption>Key-rate durations</figcaption><svg id="kr" viewBox="0 0 420 200"></svg></figure>
+    </div>
+    <div id="workouts"></div>
+    <h2>Cash flows per 100 outstanding</h2>
+    <div class="scroll"><table id="flows"></table></div>
+  </section>
+</main>
+
+<main id="demand" class="tab" hidden>
+  <section class="panel">
+    <div class="row">
+      <label>Issue size to place<input id="size" type="number" step="any" value="600000000"></label>
+      <label>Benchmark yield<input id="bench" type="number" step="any" value="0.07"></label>
+    </div>
+    <label>Observations CSV<textarea id="csv" rows="18" spellcheck="false"></textarea></label>
+    <button id="fit" class="primary">Estimate</button>
+    <p id="err2" class="error" role="alert"></p>
+  </section>
+  <section class="output">
+    <div id="cards2" class="cards"></div>
+    <table id="est"></table>
+    <p class="note">OLS is shown only to expose simultaneity bias. Use the 2SLS row.</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

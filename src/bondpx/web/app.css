@@ -1,0 +1,31 @@
+:root{--bg:#f6f7f9;--fg:#16202e;--mut:#5d6b7e;--card:#fff;--line:#dde2ea;--acc:#1f5fd1;--bad:#b3261e}
+@media (prefers-color-scheme:dark){:root{--bg:#0f141b;--fg:#e6ebf2;--mut:#93a1b5;--card:#171e28;--line:#2a3442;--acc:#6ea0ff;--bad:#ff8a80}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,sans-serif}
+header{display:flex;gap:24px;align-items:center;flex-wrap:wrap;padding:12px 24px;border-bottom:1px solid var(--line);background:var(--card)}
+h1{font-size:18px;margin:0}h1 span{color:var(--mut);font-weight:400}h2{font-size:14px}
+nav{display:flex;gap:6px}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:6px;padding:7px 14px;cursor:pointer}
+button.on,button.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+.tab{display:grid;grid-template-columns:minmax(320px,430px) 1fr;gap:20px;padding:20px 24px}
+.tab[hidden]{display:none}
+@media (max-width:860px){.tab{grid-template-columns:1fr}}
+label{display:block;color:var(--mut);margin-bottom:10px;flex:1}
+input,select,textarea{display:block;width:100%;margin-top:4px;font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:7px}
+textarea{font:12px/1.4 ui-monospace,monospace}
+.row{display:flex;gap:10px}
+details{margin-bottom:10px}
+.output{min-width:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.card small{display:block;color:var(--mut)}.card b{font-size:18px;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-top:12px}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px}
+figcaption{color:var(--mut)}
+svg{width:100%;height:auto}svg text{fill:var(--mut);font-size:10px}
+svg .l{fill:none;stroke:var(--acc);stroke-width:2}svg .b{fill:var(--acc)}svg .a{stroke:var(--line)}
+.scroll{max-height:340px;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:8px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:6px 10px;text-align:right;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}
+th{color:var(--mut);font-weight:500}
+.error{color:var(--bad);white-space:pre-wrap}.note{color:var(--mut)}

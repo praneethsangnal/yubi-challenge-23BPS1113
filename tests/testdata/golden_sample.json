@@ -1,0 +1,132 @@
+{
+ "note": "Sample portfolio as priced by a separate Go implementation of the same conventions.",
+ "bonds": {
+  "NCD-A": {
+   "settlement": "2026-12-07",
+   "clean_price": 103.25,
+   "accrued_interest": -0.2280821917808225,
+   "yield": 0.08172041081670614,
+   "yield_to_worst": 0.08172041081670614,
+   "modified_duration": 2.9803933346807967,
+   "convexity": 11.013695408285507,
+   "dv01": 0.030704583716165003,
+   "z_spread": 0.019114501791188204,
+   "effective_duration": 3.017722469533726
+  },
+  "GSEC-B": {
+   "settlement": "2026-12-07",
+   "clean_price": 101.71848294356712,
+   "accrued_interest": 2.373388888888889,
+   "yield": 0.0687,
+   "yield_to_worst": 0.0687,
+   "modified_duration": 5.426695231332571,
+   "convexity": 37.11351352997833,
+   "dv01": 0.056487486449367026,
+   "z_spread": 0.0032578373103033715,
+   "effective_duration": 5.475527900105434
+  },
+  "AMRT-C": {
+   "settlement": "2026-12-07",
+   "clean_price": 104.1,
+   "accrued_interest": 1.9375342465753427,
+   "yield": 0.08190185190802263,
+   "yield_to_worst": 0.08190185190802263,
+   "modified_duration": 1.8007680517644542,
+   "convexity": 4.468196845444502,
+   "dv01": 0.01909490039591123,
+   "z_spread": 0.021671800105721707,
+   "effective_duration": 1.788238679207304
+  },
+  "CALL-D": {
+   "settlement": "2026-12-07",
+   "clean_price": 106.4,
+   "accrued_interest": 7.132191780821919,
+   "yield": 0.09187466366064394,
+   "yield_to_worst": 0.06991773910497821,
+   "modified_duration": 5.620959944215689,
+   "convexity": 46.0468345595396,
+   "dv01": 0.06381599023790137,
+   "z_spread": 0.022719290239034087,
+   "effective_duration": 5.985877217102256
+  },
+  "PUT-E": {
+   "settlement": "2026-12-07",
+   "clean_price": 105.62697067990801,
+   "accrued_interest": 0.46109589041095894,
+   "yield": 0.08284097067066258,
+   "yield_to_worst": 0.08284097067066258,
+   "modified_duration": 3.3876719539628355,
+   "convexity": 13.24330542046652,
+   "dv01": 0.03593915677704119,
+   "z_spread": 0.02100000000000003,
+   "effective_duration": 3.316916953161426
+  },
+  "ZERO-F": {
+   "settlement": "2026-12-07",
+   "clean_price": 67.08177780393596,
+   "accrued_interest": 0,
+   "yield": 0.0815,
+   "yield_to_worst": 0.0815,
+   "modified_duration": 4.711872779434955,
+   "convexity": 26.5585391528579,
+   "dv01": 0.031608080283046985,
+   "z_spread": 0.015406607141567427,
+   "effective_duration": 4.96930974792522
+  },
+  "FRN-G": {
+   "settlement": "2026-12-07",
+   "clean_price": 99.68838805752806,
+   "accrued_interest": 1.7130277777777778,
+   "yield": 0.08106138733155287,
+   "yield_to_worst": 0.08106138733155287,
+   "modified_duration": 3.929514699821264,
+   "convexity": 18.421251904243224,
+   "dv01": 0.03984583541075241,
+   "z_spread": 0.019200000000000057,
+   "effective_duration": 0.03391782294532652
+  },
+  "STUB-H": {
+   "settlement": "2026-12-07",
+   "clean_price": 99.85,
+   "accrued_interest": 2.9794444444444443,
+   "yield": 0.08663621129366836,
+   "yield_to_worst": 0.08663621129366836,
+   "modified_duration": 4.707532372065839,
+   "convexity": 28.494407747089735,
+   "dv01": 0.048407293852376805,
+   "z_spread": 0.02115689467904186,
+   "effective_duration": 4.786635125538576
+  },
+  "XIRR-I": {
+   "settlement": "2026-12-07",
+   "clean_price": 101.25282869263063,
+   "accrued_interest": 0.3054794520547945,
+   "yield": 0.1085,
+   "yield_to_worst": 0.1085,
+   "modified_duration": 1.621055040482784,
+   "convexity": 4.248578992405685,
+   "dv01": 0.01646316073208461,
+   "z_spread": 0.044589502043459905,
+   "effective_duration": 1.7442542889393626
+  },
+  "USD-J": {
+   "settlement": "2026-12-08",
+   "clean_price": 96.96305555555556,
+   "accrued_interest": 2.1369444444444445,
+   "yield": 0.08487102807131183,
+   "yield_to_worst": 0.08487102807131183,
+   "modified_duration": 4.6964887074235,
+   "convexity": 27.914440285587396,
+   "dv01": 0.0465422030905669,
+   "z_spread": 0.019137241621199997,
+   "effective_duration": 4.794739942183805
+  }
+ },
+ "totals": {
+  "priced": 10,
+  "rejected": 0,
+  "market_value": 136346206.7679055,
+  "dv01": 52633.55401316095,
+  "value_weighted_modified_duration": 3.8602873714525896
+ }
+}

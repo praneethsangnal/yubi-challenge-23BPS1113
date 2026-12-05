@@ -2,8 +2,8 @@
 
 **Candidate Name:** Praneeth Sangnal\
 **Institution & Roll Identifier:** Vellore Institute of Technology Chennai | 23BPS1113\
-**GitHub Repository Link:** REPO_URL\
-**Target Commit Hash:** COMMIT_SHA
+**GitHub Repository Link:** https://github.com/praneethsangnal/yubi-challenge-23BPS1113\
+**Target Commit Hash:** 3ad910e85d8dc6ba78542d42d1c7fd62d076c906 (code freeze)
 
 ## 1. Problem Definition
 Turn term sheets and market data into reproducible prices, yields and risk at portfolio speed. Conventions (day counts, stubs, holidays, record dates, amortisation, options) dominate correctness.
